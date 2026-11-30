@@ -103,17 +103,9 @@ Kamera açılmazsa Windows kamera erişim izninin açık olduğundan emin olun:
 
 ---
 
-## Ekran Görüntüleri
+## Ekran Görüntüsü
 
-> Not: Ekran görüntüleri yalnızca öğrencinin kendi yüzü veya açık izni alınmış gönüllü örneklerle oluşturulmuştur.
-
-### 1. Resim Modunda Yüz Algılama, Dikdörtgen, Etiket ve Güven Skoru
-
-![Resim Modunda Yüz Algılama ve Tanıma](docs/screenshots/image-recognition.png)
-
-### 2. Kamera / Eğitim ve Örnek Ekleme Ekranı
-
-![Kamera ve Eğitim Ekranı](docs/screenshots/camera-training.png)
+![Uygulama Ekran Görüntüsü](docs/screenshots/app-screenshot.png)
 
 ---
 
