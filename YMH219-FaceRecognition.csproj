@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FaceRecognitionApp</RootNamespace>
+    <AssemblyName>YMH219-FaceRecognition</AssemblyName>
+    <Product>OpenCV ile Yüz Algılama ve Tanıma - Eğitsel Uygulama</Product>
+  </PropertyGroup>
+
+  <!-- Ağ erişimi kullanılmadığını açıkça göstermek için örtük System.Net.Http using'i kaldırılır -->
+  <ItemGroup>
+    <Using Remove="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4" Version="4.13.0.20261107" />
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.13.0.20261107" />
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.13.0.20261107" />
+  </ItemGroup>
+
+  <!-- Haar cascade dosyası derleme çıktısına (bin/.../Models) kopyalanır.
+       "Update" kullanıldığı için dosya henüz yoksa bile proje derlenir. -->
+  <ItemGroup>
+    <None Update="Models\*.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

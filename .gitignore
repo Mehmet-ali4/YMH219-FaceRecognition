@@ -1,0 +1,52 @@
+## ------------------------------------------------------------------
+## Visual Studio / .NET derleme çıktıları ve kullanıcıya özel dosyalar
+## ------------------------------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+TestResult*/
+[Bb]uild[Ll]og.*
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+PublishProfiles/
+
+## İşletim sistemi geçici dosyaları
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## ------------------------------------------------------------------
+## Gizlilik: Yüz örnekleri ve eğitilmiş model dosyaları repoya GİRMEZ
+## (Uygulama verileri %LOCALAPPDATA%\YMH219-FaceRecognition altına yazar;
+##  ancak proje klasörüne yanlışlıkla kopyalanırsa da engellenir.)
+## ------------------------------------------------------------------
+FaceData/
+**/FaceData/
+samples/
+**/samples/
+trained_model*.yml
+trained_model*.yaml
+trained_model*.xml
+lbph_model*.yml
+lbph_model*.yaml
+lbph_model*.xml
+
+## ------------------------------------------------------------------
+## Models/ klasöründeki hazır OpenCV Haar cascade XML dosyası repoda
+## TUTULMALIDIR (ignore edilmez).
+## ------------------------------------------------------------------
+!Models/
+!Models/haarcascade_frontalface_default.xml
